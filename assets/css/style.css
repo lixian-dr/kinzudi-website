@@ -1,0 +1,294 @@
+/* =========================================================
+   Kinzudi Secondary School — muonekano wa website
+   Buluu iliyokolea (navy), nyeupe na njano. Rangi zote ziko hapa.
+   ========================================================= */
+@font-face { font-family: "Figtree"; font-weight: 400; font-display: swap; src: url("../fonts/figtree-latin-400-normal.woff2") format("woff2"), url("https://cdn.jsdelivr.net/npm/@fontsource/figtree@5.3.1/files/figtree-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 600; font-display: swap; src: url("../fonts/figtree-latin-600-normal.woff2") format("woff2"), url("https://cdn.jsdelivr.net/npm/@fontsource/figtree@5.3.1/files/figtree-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 700; font-display: swap; src: url("../fonts/figtree-latin-700-normal.woff2") format("woff2"), url("https://cdn.jsdelivr.net/npm/@fontsource/figtree@5.3.1/files/figtree-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 800; font-display: swap; src: url("../fonts/figtree-latin-800-normal.woff2") format("woff2"), url("https://cdn.jsdelivr.net/npm/@fontsource/figtree@5.3.1/files/figtree-latin-800-normal.woff2") format("woff2"); }
+
+:root {
+  --navy: #0e2a5c;
+  --navy-2: #0a1f45;
+  --buluu: #1d5fbf;
+  --anga: #eaf1fb;
+  --njano: #f5b301;
+  --njano-2: #dc9f00;
+
+  /* Majina yanayotumiwa pia na admin */
+  --kijani: var(--navy);
+  --kijani-2: var(--navy-2);
+  --kijani-hafifu: var(--anga);
+  --dhahabu: var(--njano);
+  --wino: #1c2433;
+  --kijivu: #5d6878;
+  --mstari: #e3e8f0;
+  --nyuma: #ffffff;
+  --nyeupe: #ffffff;
+  --radius: 14px;
+  --kivuli: 0 2px 6px rgba(14,42,92,.06), 0 14px 34px rgba(14,42,92,.10);
+  --upana: 1200px;
+  --sans: "Figtree", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body { margin: 0; font-family: var(--sans); font-size: 17px; line-height: 1.65; color: var(--wino); background: var(--nyuma); }
+img { max-width: 100%; display: block; }
+a { color: var(--buluu); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--njano); outline-offset: 2px; }
+h1, h2, h3 { font-weight: 800; line-height: 1.12; color: var(--navy); margin: 0 0 .5em; letter-spacing: -.015em; }
+h1 { font-size: clamp(2.3rem, 5.2vw, 3.9rem); }
+h2 { font-size: clamp(1.7rem, 3.3vw, 2.5rem); }
+h3 { font-size: 1.22rem; font-weight: 700; letter-spacing: -.005em; }
+p { margin: 0 0 1em; }
+.chombo { max-width: var(--upana); margin: 0 auto; padding: 0 24px; }
+.katikati { text-align: center; }
+.utangulizi { color: var(--kijivu); font-size: 1.08rem; max-width: 640px; }
+.katikati .utangulizi { margin-left: auto; margin-right: auto; }
+
+/* ---------- Kichwa ---------- */
+.taarifa-demo { background: #fff7dc; color: #7a5600; font-size: .85rem; text-align: center; padding: 6px 12px; }
+.mstari-juu { background: var(--navy-2); color: #b9c8e4; font-size: .85rem; }
+.mstari-juu .chombo { display: flex; gap: 18px; flex-wrap: wrap; justify-content: space-between; padding-top: 7px; padding-bottom: 7px; }
+.mstari-juu a { color: #dbe5f5; text-decoration: none; }
+.kichwa { background: var(--navy); position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(0,0,0,.18); }
+.kichwa .chombo { display: flex; align-items: center; gap: 22px; padding-top: 12px; padding-bottom: 12px; position: relative; }
+.nembo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; margin-right: auto; }
+.nembo img { width: 50px; height: 50px; }
+.nembo strong { display: block; font-size: 1.2rem; font-weight: 800; line-height: 1.1; }
+.nembo small { display: block; color: #b9c8e4; font-size: .78rem; }
+.menyu { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.menyu a { display: block; padding: 8px 12px; text-decoration: none; color: #e8eef9; font-weight: 600; font-size: .96rem; position: relative; }
+.menyu a:hover { color: #fff; }
+.menyu a.hai { color: var(--njano); }
+.menyu a.hai::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 3px; border-radius: 2px; background: var(--njano); }
+.kichwa .kitufe-kuu { padding: 10px 18px; }
+.kitufe-menyu { display: none; background: transparent; border: 1px solid rgba(255,255,255,.35); border-radius: 8px; padding: 7px 12px; font-size: 1.2rem; cursor: pointer; color: #fff; }
+@media (max-width: 1080px) {
+  .kitufe-menyu { display: block; order: 3; }
+  .kichwa .kitufe-kuu { order: 2; }
+  .menyu { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--navy); flex-direction: column; padding: 6px 24px 18px; box-shadow: 0 12px 20px rgba(0,0,0,.25); }
+  .menyu.wazi { display: flex; }
+  .menyu a { padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+  .menyu a.hai::after { display: none; }
+}
+@media (max-width: 520px) { .kichwa .kitufe-kuu { display: none; } .nembo strong { font-size: 1.05rem; } }
+
+/* ---------- Vitufe ---------- */
+.vitufe { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 28px; }
+.kitufe { display: inline-block; padding: 13px 24px; border-radius: 10px; font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: .98rem; font-family: var(--sans); line-height: 1.2; transition: background .15s, transform .15s; }
+.kitufe:hover { transform: translateY(-1px); }
+.kitufe-kuu { background: var(--njano); color: var(--navy-2); }
+.kitufe-kuu:hover { background: #ffc21f; color: var(--navy-2); }
+.kitufe-kijani { background: var(--navy); color: #fff; }
+.kitufe-kijani:hover { background: var(--navy-2); color: #fff; }
+.kitufe-mweupe { background: #fff; color: var(--navy); border-color: #d3dcea; }
+.kitufe-mweupe:hover { border-color: var(--navy); color: var(--navy); }
+.kiungo { font-weight: 700; color: var(--buluu); text-decoration: none; }
+.kiungo:hover { text-decoration: underline; }
+
+/* ---------- Bango (hero) ---------- */
+.bango { position: relative; min-height: 600px; display: flex; align-items: center; overflow: hidden; background: var(--anga); }
+.bango-picha { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center right; }
+.bango::before { content: ""; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(90deg, rgba(240,245,252,.97) 0%, rgba(240,245,252,.92) 34%, rgba(240,245,252,.35) 58%, rgba(240,245,252,0) 75%); }
+.bango .chombo { position: relative; z-index: 2; width: 100%; padding-top: 70px; padding-bottom: 150px; }
+.bango-maandishi { max-width: 620px; }
+.bango h1 { font-size: clamp(2.2rem, 4.6vw, 3.5rem); }
+.bango-juu { color: var(--buluu); font-weight: 700; font-size: 1.1rem; margin-bottom: 12px; }
+.bango h1 { color: var(--wino); margin-bottom: .35em; }
+.bango h1 span { color: var(--buluu); display: block; }
+.bango-maelezo { font-size: 1.14rem; color: #3a4557; }
+.bango-maelezo p:last-child { margin: 0; }
+.kauli { display: inline-block; margin-top: 18px; font-weight: 700; color: var(--navy); border-left: 4px solid var(--njano); padding-left: 12px; }
+.kauli p { margin: 0; }
+@media (max-width: 860px) {
+  .bango { min-height: 0; flex-direction: column; align-items: stretch; }
+  .bango-picha { position: relative; height: 260px; order: 2; }
+  .bango::before { display: none; }
+  .bango .chombo { padding-top: 40px; padding-bottom: 32px; }
+}
+
+/* Sifa nne juu ya bango */
+.sifa-ukanda { position: relative; z-index: 5; margin-top: -96px; }
+.sifa { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--navy); border-radius: var(--radius); box-shadow: var(--kivuli); color: #fff; }
+.sifa > div { display: flex; gap: 14px; padding: 26px 24px; align-items: flex-start; }
+.sifa > div + div { border-left: 1px solid rgba(255,255,255,.12); }
+.sifa svg { flex: none; width: 36px; height: 36px; color: var(--njano); }
+.sifa strong { display: block; font-size: 1.05rem; margin-bottom: 2px; }
+.sifa span { color: #b9c8e4; font-size: .9rem; line-height: 1.45; display: block; }
+@media (max-width: 960px) { .sifa { grid-template-columns: 1fr 1fr; } .sifa > div:nth-child(3) { border-left: 0; } .sifa > div:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.12); } }
+@media (max-width: 860px) { .sifa-ukanda { margin-top: 0; padding-top: 24px; } }
+@media (max-width: 520px) { .sifa { grid-template-columns: 1fr; } .sifa > div + div { border-left: 0; border-top: 1px solid rgba(255,255,255,.12); } }
+
+/* ---------- Huduma za haraka (duara) ---------- */
+.huduma { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.huduma a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; aspect-ratio: 1; border-radius: 50%; background: #fff; border: 5px solid #d6e0ef; box-shadow: var(--kivuli); text-decoration: none; color: var(--navy); font-weight: 700; font-size: .98rem; text-align: center; padding: 12px; transition: border-color .15s, transform .15s; }
+.huduma a:hover { border-color: var(--njano); transform: translateY(-3px); }
+.huduma svg { width: 44px; height: 44px; color: var(--buluu); }
+@media (max-width: 960px) { .huduma { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 480px) { .huduma { gap: 12px; } .huduma a { font-size: .85rem; border-width: 4px; } .huduma svg { width: 32px; height: 32px; } }
+
+/* ---------- Sehemu ---------- */
+.sehemu { padding: 84px 0; }
+.sehemu-anga { background: var(--anga); }
+.sehemu-navy { background: var(--navy); color: #dbe5f5; }
+.sehemu-navy h2, .sehemu-navy h3 { color: #fff; }
+.kichwa-sehemu { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 36px; flex-wrap: wrap; }
+.kichwa-sehemu h2 { margin: 0 0 6px; }
+.kichwa-sehemu .utangulizi { margin: 0; }
+.kichwa-sehemu.katikati { justify-content: center; flex-direction: column; align-items: center; }
+.gridi { display: grid; gap: 26px; }
+.gridi-3 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.gridi-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.kadi { background: #fff; border: 1px solid var(--mstari); border-radius: var(--radius); padding: 28px; box-shadow: var(--kivuli); }
+.kadi h3 { margin-top: 0; }
+.mbili { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+@media (max-width: 900px) { .mbili { grid-template-columns: 1fr; gap: 40px; } .sehemu { padding: 60px 0; } }
+
+/* Kuhusu kwa ufupi */
+.picha-kuhusu { position: relative; }
+.picha-kuhusu img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--kivuli); }
+.picha-kuhusu .beji { position: absolute; right: -14px; bottom: -22px; background: var(--njano); color: var(--navy-2); border-radius: 12px; padding: 14px 20px; box-shadow: var(--kivuli); font-weight: 700; }
+.picha-kuhusu .beji strong { display: block; font-size: 2rem; line-height: 1; font-weight: 800; }
+.picha-kuhusu .beji strong p { margin: 0; display: inline; }
+@media (max-width: 600px) { .picha-kuhusu .beji { right: 12px; } }
+.orodha-alama { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
+.orodha-alama li { padding-left: 32px; position: relative; font-weight: 600; }
+.orodha-alama li::before { content: ""; position: absolute; left: 0; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--njano) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%230e2a5c' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat; }
+
+/* Takwimu */
+.takwimu { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+.takwimu strong { display: block; font-size: clamp(2.2rem, 4.4vw, 3.2rem); font-weight: 800; color: var(--njano); line-height: 1.1; }
+.takwimu strong p { margin: 0; display: inline; }
+.takwimu span { color: #dbe5f5; }
+@media (max-width: 720px) { .takwimu { grid-template-columns: 1fr 1fr; row-gap: 30px; } }
+
+/* Neno la Mkuu */
+.mkuu { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center; background: #fff; border-radius: var(--radius); padding: 36px; box-shadow: var(--kivuli); }
+.mkuu img { width: 220px; aspect-ratio: 4/5; object-fit: cover; border-radius: 12px; }
+.mkuu blockquote { margin: 0 0 16px; font-size: 1.2rem; line-height: 1.6; color: var(--wino); position: relative; padding-top: 34px; }
+.mkuu blockquote::before { content: "\201C"; position: absolute; top: -20px; left: -4px; font-size: 5rem; line-height: 1; color: var(--njano); font-weight: 800; }
+.mkuu blockquote p:last-child { margin: 0; }
+.mkuu cite { font-style: normal; font-weight: 800; color: var(--navy); display: block; }
+.mkuu cite p { margin: 0; }
+.mkuu .cheo { color: var(--kijivu); font-size: .95rem; }
+@media (max-width: 700px) { .mkuu { grid-template-columns: 1fr; padding: 26px; gap: 24px; } .mkuu img { width: 160px; } }
+
+/* Maisha shuleni */
+.maisha { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.maisha figure { margin: 0; position: relative; overflow: hidden; border-radius: var(--radius); aspect-ratio: 3/4; background: var(--anga); box-shadow: var(--kivuli); }
+.maisha img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.maisha figure:hover img { transform: scale(1.04); }
+.maisha figcaption { position: absolute; inset: auto 0 0 0; padding: 60px 18px 18px; color: #fff; font-weight: 700; font-size: 1.1rem; background: linear-gradient(to top, rgba(10,31,69,.9), rgba(10,31,69,0)); }
+.maisha figcaption small { display: block; font-weight: 400; color: #dbe5f5; font-size: .88rem; }
+@media (max-width: 900px) { .maisha { grid-template-columns: 1fr 1fr; } }
+
+/* Matangazo */
+.orodha-matangazo { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.orodha-matangazo li { display: grid; grid-template-columns: 70px 1fr; gap: 18px; padding: 18px; background: #fff; border-radius: 12px; border: 1px solid var(--mstari); align-items: center; }
+.siku { text-align: center; background: var(--navy); color: #fff; border-radius: 10px; padding: 8px 0; }
+.siku b { display: block; font-size: 1.6rem; line-height: 1.1; font-weight: 800; }
+.siku small { display: block; font-size: .78rem; color: var(--njano); font-weight: 700; }
+.orodha-matangazo a { font-weight: 700; text-decoration: none; color: var(--navy); font-size: 1.05rem; }
+.orodha-matangazo a:hover { color: var(--buluu); }
+.orodha-matangazo p { margin: 2px 0 0; color: var(--kijivu); font-size: .94rem; }
+
+/* Habari */
+.chapisho { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--mstari); border-radius: var(--radius); box-shadow: var(--kivuli); transition: transform .2s; }
+.chapisho:hover { transform: translateY(-4px); }
+.chapisho .picha { aspect-ratio: 16/10; object-fit: cover; width: 100%; }
+.chapisho .picha-tupu { aspect-ratio: 16/10; display: grid; place-items: center; background: linear-gradient(135deg, var(--navy), var(--buluu)); }
+.chapisho .picha-tupu img { width: 76px; }
+.chapisho .ndani { padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.chapisho h3 { margin: 0; font-size: 1.22rem; }
+.chapisho h3 a { text-decoration: none; color: var(--navy); }
+.chapisho h3 a:hover { color: var(--buluu); }
+.chapisho p { margin: 0; color: var(--kijivu); }
+.chapisho .soma { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--mstari); font-weight: 700; text-decoration: none; display: flex; justify-content: space-between; align-items: center; }
+.chapisho .soma .tarehe { font-weight: 600; color: var(--njano-2); }
+.meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.tarehe { color: var(--kijivu); font-size: .86rem; }
+.lebo { display: inline-block; font-size: .78rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: var(--njano); color: var(--navy-2); }
+.lebo-tangazo { background: var(--navy); color: #fff; }
+.lebo-mfano { background: #eef1f5; color: var(--kijivu); }
+
+/* ---------- Kurasa za ndani ---------- */
+.kichwa-ukurasa { position: relative; padding: 76px 0 64px; background: var(--navy) center/cover; color: #fff; overflow: hidden; }
+.kichwa-ukurasa::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,31,69,.95), rgba(14,42,92,.75)); }
+.kichwa-ukurasa .chombo { position: relative; }
+.kichwa-ukurasa h1 { color: #fff; margin: 0; font-size: clamp(2.1rem, 4.6vw, 3.2rem); }
+.kichwa-ukurasa p { color: #dbe5f5; margin: 10px 0 0; font-size: 1.12rem; }
+.njia-ya-mkate { font-size: .9rem; color: #b9c8e4; margin-bottom: 10px; }
+.njia-ya-mkate a { color: var(--njano); text-decoration: none; }
+
+.maandishi { max-width: 42em; }
+.picha-pembeni { margin: 0; }
+.picha-pembeni img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--kivuli); }
+.picha-pembeni figcaption { font-size: .88rem; color: var(--kijivu); margin-top: 10px; }
+.safu-tatu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.safu-tatu .kadi { border-top: 4px solid var(--njano); }
+@media (max-width: 860px) { .safu-tatu { grid-template-columns: 1fr; } }
+
+.makala { max-width: 780px; margin: 0 auto; }
+.makala h1 { font-size: clamp(2rem, 4.4vw, 2.9rem); margin-top: 14px; }
+.makala img { border-radius: var(--radius); margin: 22px 0; width: 100%; }
+.makala p { font-size: 1.1rem; }
+
+.jedwali { width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--kivuli); border: 1px solid var(--mstari); }
+.jedwali th, .jedwali td { text-align: left; padding: 15px 18px; border-bottom: 1px solid var(--mstari); vertical-align: middle; }
+.jedwali tr:last-child td { border-bottom: 0; }
+.jedwali th { background: var(--navy); color: #fff; font-size: .9rem; font-weight: 700; }
+@media (max-width: 600px) {
+  .jedwali thead { display: none; }
+  .jedwali tr { display: block; border-bottom: 1px solid var(--mstari); padding: 10px 6px; }
+  .jedwali td { display: block; border: 0; padding: 4px 12px; }
+}
+
+.block p:last-child { margin-bottom: 0; }
+.kishika-nafasi { background: #fff3c4; border-bottom: 2px dashed var(--njano-2); padding: 0 4px; border-radius: 3px; }
+.tupu { color: var(--kijivu); font-style: italic; }
+
+/* Mawasiliano */
+.ramani { width: 100%; height: 100%; min-height: 380px; border: 0; border-radius: var(--radius); box-shadow: var(--kivuli); }
+.orodha-mawasiliano { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.orodha-mawasiliano li { display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid var(--mstari); border-radius: 12px; padding: 18px; }
+.orodha-mawasiliano .ikoni { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--anga); color: var(--buluu); display: grid; place-items: center; }
+.orodha-mawasiliano .ikoni svg { width: 22px; height: 22px; }
+.orodha-mawasiliano b { display: block; color: var(--navy); }
+.orodha-mawasiliano span, .orodha-mawasiliano div.block, .orodha-mawasiliano div[data-block] { color: var(--kijivu); }
+
+/* ---------- Kijachini ---------- */
+.kijachini { background: var(--navy); color: #c3d0e8; padding: 70px 0 0; font-size: .96rem; }
+.kijachini .safu { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px; }
+@media (max-width: 900px) { .kijachini .safu { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .kijachini .safu { grid-template-columns: 1fr; } }
+.kijachini h3 { color: #fff; font-size: 1.15rem; margin-bottom: 16px; }
+.kijachini .nembo { margin-bottom: 16px; }
+.kijachini a { color: #dbe5f5; text-decoration: none; }
+.kijachini a:hover { color: var(--njano); }
+.kijachini ul { list-style: none; padding: 0; margin: 0; }
+.kijachini li { margin-bottom: 9px; }
+.kijachini .chini { background: var(--navy-2); margin-top: 56px; }
+.kijachini .chini .chombo { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 18px; padding-bottom: 18px; font-size: .88rem; color: #9fb1cf; align-items: center; }
+.mitandao { display: flex; gap: 10px; align-items: center; }
+.mitandao a { width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.08); display: grid; place-items: center; }
+.mitandao a:hover { background: var(--njano); color: var(--navy); }
+.mitandao svg { width: 16px; height: 16px; }
+.juu-kitufe { position: fixed; right: 18px; bottom: 86px; width: 46px; height: 46px; border-radius: 50%; background: var(--njano); color: var(--navy); border: 0; cursor: pointer; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.2); z-index: 60; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.juu-kitufe.onekana { opacity: 1; pointer-events: auto; }
+.juu-kitufe svg { width: 22px; height: 22px; }
+.whatsapp { position: fixed; right: 18px; bottom: 18px; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.25); z-index: 60; }
+.whatsapp svg { width: 30px; height: 30px; }
+body:not(:has(.whatsapp)) .juu-kitufe { bottom: 18px; }
+
+/* Kuonekana kwa bango mara moja */
+@media (prefers-reduced-motion: no-preference) {
+  .bango-maandishi { animation: ingia .7s ease-out both; }
+  .sifa { animation: ingia .7s .2s ease-out both; }
+}
+@keyframes ingia { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.sehemu-navy .kishika-nafasi { background: rgba(255,255,255,.12); color: #fff; border-bottom-color: var(--njano); }
+@media (max-width: 600px) { .mstari-juu .chombo > span:last-child { display: none; } }

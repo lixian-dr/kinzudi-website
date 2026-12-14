@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><title>Mchoro wa uwanja wa michezo (badilisha na picha halisi)</title>
+<rect width="800" height="600" fill="#cfe3f5"/><rect y="230" width="800" height="370" fill="#4f9a4a"/>
+<g fill="#5aa653"><rect y="290" width="800" height="50"/><rect y="390" width="800" height="50"/><rect y="490" width="800" height="50"/></g>
+<g stroke="#f6f8fb" stroke-width="6" fill="none"><path d="M60 560 L160 260 H640 L740 560Z"/><path d="M110 410 H690"/><ellipse cx="400" cy="410" rx="90" ry="40"/><path d="M300 260 v40 h200 v-40"/></g>
+<g stroke="#f6f8fb" stroke-width="8" fill="none"><path d="M340 262 V200 H460 V262"/></g><path d="M340 200 H460 V262 H340Z" fill="#f6f8fb" fill-opacity=".25"/>
+<circle cx="520" cy="470" r="34" fill="#f6f8fb"/><path d="M520 450 l16 12 -6 19 h-20 l-6 -19z" fill="#14325a"/><g stroke="#14325a" stroke-width="3"><path d="M520 436v14M536 462l15-5M530 481l9 12M510 481l-9 12M504 462l-15-5"/></g>
+<circle cx="120" cy="110" r="46" fill="#f2b51c"/>
+</svg>

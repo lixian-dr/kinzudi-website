@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><title>Mchoro wa maabara (badilisha na picha halisi)</title>
+<rect width="800" height="600" fill="#24493c"/><rect x="0" y="420" width="800" height="180" fill="#14325a"/><rect x="0" y="420" width="800" height="16" fill="#0f2645"/>
+<g stroke="#f6f8fb" stroke-opacity=".35" stroke-width="3" fill="none"><path d="M300 110h160M300 150h110"/><path d="M540 110 q30 -40 60 0 t60 0"/></g>
+<path d="M200 260 h60 v70 l70 90 h-200 l70 -90z" fill="#e8f1fb" stroke="#f6f8fb" stroke-width="6"/><path d="M160 395 l40 -50 h60 l40 50 l20 25 h-180z" fill="#f2b51c"/>
+<rect x="400" y="230" width="40" height="190" rx="18" fill="#e8f1fb"/><rect x="400" y="330" width="40" height="90" rx="18" fill="#d2433f"/>
+<rect x="470" y="260" width="40" height="160" rx="18" fill="#e8f1fb"/><rect x="470" y="350" width="40" height="70" rx="18" fill="#3fa36b"/>
+<circle cx="620" cy="350" r="70" fill="#e8f1fb"/><rect x="600" y="230" width="40" height="70" fill="#e8f1fb"/><path d="M555 360 a65 65 0 0 0 130 0z" fill="#5aa9e6"/>
+<g fill="#ffffff" fill-opacity=".8"><circle cx="230" cy="230" r="9"/><circle cx="245" cy="200" r="6"/><circle cx="625" cy="205" r="8"/><circle cx="612" cy="180" r="5"/></g>
+</svg>

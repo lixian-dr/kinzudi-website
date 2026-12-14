@@ -1,0 +1,30 @@
+body.admin { background: #f3f5f4; }
+.admin-kichwa { background: #fff; border-bottom: 3px solid var(--dhahabu); }
+.admin-kichwa .chombo { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+#mtumiaji { display: flex; align-items: center; gap: 10px; font-size: .9rem; flex-wrap: wrap; }
+#programu { padding-top: 24px; padding-bottom: 60px; }
+.kisanduku-ingia { max-width: 420px; margin: 40px auto; }
+.fomu label { display: block; font-weight: 600; font-size: .88rem; margin: 12px 0 4px; }
+.fomu input, .fomu select, .fomu textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; background: #fff; }
+.fomu textarea { min-height: 180px; resize: vertical; }
+.fomu .vitufe { margin-top: 16px; }
+.vichupo { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 18px; border-bottom: 1px solid var(--mstari); padding-bottom: 10px; }
+.vichupo button { background: #fff; border: 1px solid var(--mstari); border-radius: 8px; padding: 8px 14px; cursor: pointer; font: inherit; font-weight: 600; color: var(--wino); }
+.vichupo button.hai { background: var(--kijani); color: #fff; border-color: var(--kijani); }
+.kitufe-mdogo { padding: 6px 12px; font-size: .85rem; border-radius: 8px; border: 1px solid var(--mstari); background: #fff; cursor: pointer; font: inherit; font-size: .85rem; }
+.kitufe-hatari { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+.kitufe-kijivu { background: #fff; color: var(--wino); border: 1px solid #cbd5e1; }
+button.kitufe { font-family: inherit; }
+.hali { display: inline-block; font-size: .72rem; font-weight: 700; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; }
+.hali-draft { background: #f3f4f6; color: #4b5563; }
+.hali-pending { background: #fef3c7; color: #92400e; }
+.hali-published { background: #dcfce7; color: #166534; }
+.hali-rejected { background: #fee2e2; color: #991b1b; }
+.role { background: var(--kijani-hafifu); color: var(--kijani); padding: 2px 8px; border-radius: 6px; font-weight: 700; font-size: .78rem; }
+.vichujio { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+.vichujio select { padding: 7px 10px; border-radius: 8px; border: 1px solid #cbd5e1; font: inherit; }
+.maoni { background: #fef2f2; border-left: 3px solid #b91c1c; padding: 8px 12px; border-radius: 6px; font-size: .9rem; margin: 8px 0; }
+.ujumbe { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: #111827; color: #fff; padding: 10px 18px; border-radius: 10px; z-index: 100; box-shadow: var(--kivuli); max-width: 90vw; }
+.ujumbe.kosa { background: #b91c1c; }
+.msaada { font-size: .85rem; color: var(--kijivu); }
+.jedwali td .vitufe { margin: 0; gap: 6px; }

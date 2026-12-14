@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><title>Mchoro wa jengo la shule (badilisha na picha halisi)</title>
+<rect width="800" height="600" fill="#cfe3f5"/><circle cx="640" cy="120" r="56" fill="#f2b51c"/>
+<path d="M0 470 Q200 430 400 455 T800 445 V600 H0Z" fill="#7fb069"/>
+<rect x="0" y="500" width="800" height="100" fill="#5c9450"/>
+<g><rect x="110" y="250" width="580" height="230" fill="#f6f8fb"/><rect x="110" y="250" width="580" height="22" fill="#14325a"/>
+<path d="M90 255 L400 170 L710 255Z" fill="#b5473a"/><rect x="330" y="200" width="140" height="58" fill="#f6f8fb"/>
+<text x="400" y="238" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#14325a">KINZUDI</text>
+<g fill="#24493c">
+<rect x="140" y="300" width="70" height="60"/><rect x="235" y="300" width="70" height="60"/><rect x="495" y="300" width="70" height="60"/><rect x="590" y="300" width="70" height="60"/>
+<rect x="140" y="390" width="70" height="60"/><rect x="235" y="390" width="70" height="60"/><rect x="495" y="390" width="70" height="60"/><rect x="590" y="390" width="70" height="60"/></g>
+<g stroke="#f6f8fb" stroke-width="4"><path d="M175 300v60M140 330h70M270 300v60M235 330h70M530 300v60M495 330h70M625 300v60M590 330h70M175 390v60M140 420h70M270 390v60M235 420h70M530 390v60M495 420h70M625 390v60M590 420h70"/></g>
+<rect x="355" y="350" width="90" height="130" fill="#14325a"/><rect x="398" y="350" width="4" height="130" fill="#f6f8fb"/></g>
+<rect x="60" y="300" width="6" height="200" fill="#6b7280"/><path d="M66 300H110L66 326Z" fill="#1eb53a"/><path d="M66 326L110 300H136V318L92 344H66Z" fill="#fcd116"/><path d="M66 336L122 300H136V308L80 344H66Z" fill="#000"/><path d="M136 318V344H92Z" fill="#00a3dd"/>
+<g fill="#3f7d3a"><circle cx="740" cy="430" r="45"/><circle cx="770" cy="460" r="35"/></g><rect x="745" y="460" width="10" height="50" fill="#6b4b2a"/>
+<rect x="250" y="500" width="300" height="100" fill="#d9c9a3"/>
+</svg>
