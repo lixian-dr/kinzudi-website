@@ -56,7 +56,7 @@ p { margin: 0 0 1em; }
 .kichwa { background: var(--navy); position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(0,0,0,.18); }
 .kichwa .chombo { display: flex; align-items: center; gap: 22px; padding-top: 12px; padding-bottom: 12px; position: relative; }
 .nembo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; margin-right: auto; }
-.nembo img { width: 50px; height: 50px; }
+.nembo img { height: 62px; width: auto; }
 .nembo strong { display: block; font-size: 1.2rem; font-weight: 800; line-height: 1.1; }
 .nembo small { display: block; color: #b9c8e4; font-size: .78rem; }
 .menyu { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
@@ -201,7 +201,7 @@ p { margin: 0 0 1em; }
 .chapisho:hover { transform: translateY(-4px); }
 .chapisho .picha { aspect-ratio: 16/10; object-fit: cover; width: 100%; }
 .chapisho .picha-tupu { aspect-ratio: 16/10; display: grid; place-items: center; background: linear-gradient(135deg, var(--navy), var(--buluu)); }
-.chapisho .picha-tupu img { width: 76px; }
+.chapisho .picha-tupu img { width: 120px; }
 .chapisho .ndani { padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .chapisho h3 { margin: 0; font-size: 1.22rem; }
 .chapisho h3 a { text-decoration: none; color: var(--navy); }

@@ -32,7 +32,7 @@
       ${window.KZ && window.KZ.demo ? `<div class="taarifa-demo">Hali ya majaribio: habari na nyaraka zinazoonekana ni za MFANO hadi Supabase iunganishwe.</div>` : ""}
       <div class="mstari-juu"><div class="chombo"><span>${kushoto}</span><span>${S.barua ? `<a href="mailto:${esc(S.barua)}">${esc(S.barua)}</a>` : "Shule ya Sekondari ya Serikali"}</span></div></div>
       <header class="kichwa"><div class="chombo">
-        <a class="nembo" href="index.html"><img src="assets/img/nembo.svg" alt="Nembo ya ${esc(S.jina)}">
+        <a class="nembo" href="index.html"><img src="assets/img/nembo.png" alt="Nembo ya ${esc(S.jina)}">
           <span><strong>${esc(S.jina || "Kinzudi Secondary School")}</strong><small>Dar es Salaam, Tanzania</small></span></a>
         <ul class="menyu">${MENYU.map(([h, t]) => `<li><a href="${h}" class="${h === sasa || (sasa === "habari-moja.html" && h === "habari.html") ? "hai" : ""}">${t}</a></li>`).join("")}</ul>
         <a class="kitufe kitufe-kuu" href="udahili.html">Jiunge nasi</a>
@@ -52,7 +52,7 @@
       <footer class="kijachini">
         <div class="chombo safu">
           <div>
-            <a class="nembo" href="index.html"><img src="assets/img/nembo.svg" alt=""><span><strong>${esc(S.jina)}</strong><small>Shule ya Sekondari ya Serikali</small></span></a>
+            <a class="nembo" href="index.html"><img src="assets/img/nembo.png" alt=""><span><strong>${esc(S.jina)}</strong><small>Shule ya Sekondari ya Serikali</small></span></a>
             <p>${esc(S.anwani)}</p>
             ${S.simu ? `<p>Simu: <a href="tel:${esc(S.simu.replace(/\s/g, ""))}">${esc(S.simu)}</a></p>` : ""}
             ${S.barua ? `<p><a href="mailto:${esc(S.barua)}">${esc(S.barua)}</a></p>` : ""}
@@ -90,7 +90,7 @@
     const kiungo = `habari-moja.html?id=${encodeURIComponent(p.id)}`;
     const picha = p.image_url
       ? `<img class="picha" src="${esc(salamaUrl(p.image_url))}" alt="" loading="lazy">`
-      : `<div class="picha-tupu"><img src="assets/img/nembo.svg" alt=""></div>`;
+      : `<div class="picha-tupu"><img src="assets/img/nembo.png" alt=""></div>`;
     return `<article class="chapisho">${picha}<div class="ndani">
       <div class="meta">${lebo(p)}</div>
       <h3><a href="${kiungo}">${esc(p.title)}</a></h3>
