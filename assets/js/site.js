@@ -165,5 +165,40 @@
     }
   }
 
-  document.addEventListener("DOMContentLoaded", () => { kichwa(); kijachini(); jaza(); });
+  // Bango kuu: picha zinazobadilika
+  function slaidi() {
+    const eneo = document.querySelector(".bango-slaidi");
+    if (!eneo) return;
+    const picha = [...eneo.querySelectorAll(".bango-picha")];
+    const vitone = eneo.querySelector(".slaidi-vitone");
+    if (picha.length < 2) { eneo.querySelector(".slaidi-vitufe")?.remove(); return; }
+    let sasa = 0, saa = null;
+    const punguza = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    vitone.innerHTML = picha.map((_, i) => `<button type="button" role="tab" aria-label="Picha ya ${i + 1}" aria-selected="${i === 0}"></button>`).join("");
+    const vit = [...vitone.children];
+    const onyesha = (i) => {
+      sasa = (i + picha.length) % picha.length;
+      picha.forEach((p, k) => p.classList.toggle("hai", k === sasa));
+      vit.forEach((v, k) => v.setAttribute("aria-selected", k === sasa));
+    };
+    const anza = () => { if (!punguza) { clearInterval(saa); saa = setInterval(() => onyesha(sasa + 1), 6000); } };
+    const simama = () => clearInterval(saa);
+    eneo.querySelectorAll("[data-slaidi]").forEach(b => b.onclick = () => { onyesha(sasa + +b.dataset.slaidi); anza(); });
+    vit.forEach((v, k) => v.onclick = () => { onyesha(k); anza(); });
+    const bango = eneo.closest(".bango") || eneo;
+    bango.addEventListener("mouseenter", simama);
+    bango.addEventListener("mouseleave", anza);
+    bango.addEventListener("focusin", simama);
+    bango.addEventListener("focusout", anza);
+    document.addEventListener("visibilitychange", () => document.hidden ? simama() : anza());
+    let x0 = null;
+    eneo.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; simama(); }, { passive: true });
+    eneo.addEventListener("touchend", e => {
+      if (x0 !== null) { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) onyesha(sasa + (dx < 0 ? 1 : -1)); }
+      x0 = null; anza();
+    }, { passive: true });
+    anza();
+  }
+
+  document.addEventListener("DOMContentLoaded", () => { kichwa(); kijachini(); slaidi(); jaza(); });
 })();

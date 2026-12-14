@@ -8,14 +8,24 @@
 <meta name="theme-color" content="#0e2a5c">
 <link rel="icon" type="image/png" href="assets/img/nembo-ikoni.png">
 <link rel="preload" href="assets/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=20261214b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261214c">
 </head>
 <body>
 <div id="kichwa"></div>
 <main>
 
 <section class="bango">
-  <img class="bango-picha" data-picha="picha_bango" src="assets/img/picha/bango.jpg" alt="Wanafunzi wa Kinzudi wakisoma pamoja" loading="lazy" loading="eager" onerror="this.onerror=null;this.src='assets/img/picha/shule.svg'">
+  <div class="bango-slaidi" aria-roledescription="carousel" aria-label="Picha za shule">
+    <img class="bango-picha hai" data-picha="picha_bango" src="assets/img/picha/bango.jpg" alt="Wanafunzi wa Kinzudi wakisoma pamoja" onerror="this.onerror=null;this.src='assets/img/picha/shule.svg'">
+    <img class="bango-picha" data-picha="picha_bango_2" src="assets/img/picha/shule.jpg" alt="Majengo ya shule" loading="lazy" onerror="this.onerror=null;this.src='assets/img/picha/shule.svg'">
+    <img class="bango-picha" data-picha="picha_bango_3" src="assets/img/picha/maabara.jpg" alt="Wanafunzi maabarani" loading="lazy" onerror="this.onerror=null;this.src='assets/img/picha/maabara.svg'">
+    <img class="bango-picha" data-picha="picha_bango_4" src="assets/img/picha/mahafali.jpg" alt="Mahafali" loading="lazy" onerror="this.onerror=null;this.src='assets/img/picha/mahafali.svg'">
+    <div class="slaidi-vitufe">
+      <button type="button" class="slaidi-mshale" data-slaidi="-1" aria-label="Picha iliyopita"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <div class="slaidi-vitone" role="tablist" aria-label="Chagua picha"></div>
+      <button type="button" class="slaidi-mshale" data-slaidi="1" aria-label="Picha inayofuata"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </div>
   <div class="chombo"><div class="bango-maandishi">
     <p class="bango-juu">Karibu Kinzudi Secondary School</p>
     <h1>Tunawajenga viongozi <span>wa Tanzania ya kesho</span></h1>
@@ -116,8 +126,8 @@
 </main>
 <div id="kijachini"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="assets/js/config.js?v=20261214b"></script>
-<script src="assets/js/data.js?v=20261214b"></script>
-<script src="assets/js/site.js?v=20261214b"></script>
+<script src="assets/js/config.js?v=20261214c"></script>
+<script src="assets/js/data.js?v=20261214c"></script>
+<script src="assets/js/site.js?v=20261214c"></script>
 </body>
 </html>

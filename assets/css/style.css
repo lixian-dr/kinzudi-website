@@ -91,7 +91,16 @@ p { margin: 0 0 1em; }
 
 /* ---------- Bango (hero) ---------- */
 .bango { position: relative; min-height: 600px; display: flex; align-items: center; overflow: hidden; background: var(--anga); }
-.bango-picha { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center right; }
+.bango-slaidi { position: absolute; inset: 0; }
+.bango-picha { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center right; opacity: 0; transition: opacity 1s ease; }
+.bango-picha.hai { opacity: 1; }
+.slaidi-vitufe { position: absolute; right: 24px; bottom: 120px; z-index: 3; display: flex; align-items: center; gap: 12px; background: rgba(10,31,69,.55); padding: 6px 8px; border-radius: 999px; backdrop-filter: blur(4px); }
+.slaidi-mshale { width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.15); color: #fff; cursor: pointer; display: grid; place-items: center; }
+.slaidi-mshale:hover { background: var(--njano); color: var(--navy-2); }
+.slaidi-mshale svg { width: 20px; height: 20px; }
+.slaidi-vitone { display: flex; gap: 8px; }
+.slaidi-vitone button { width: 10px; height: 10px; padding: 0; border-radius: 999px; border: 0; background: rgba(255,255,255,.55); cursor: pointer; transition: width .25s, background .25s; }
+.slaidi-vitone button[aria-selected="true"] { width: 26px; background: var(--njano); }
 .bango::before { content: ""; position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(90deg, rgba(240,245,252,.97) 0%, rgba(240,245,252,.92) 34%, rgba(240,245,252,.35) 58%, rgba(240,245,252,0) 75%); }
 .bango .chombo { position: relative; z-index: 2; width: 100%; padding-top: 70px; padding-bottom: 150px; }
@@ -106,7 +115,8 @@ p { margin: 0 0 1em; }
 .kauli p { margin: 0; }
 @media (max-width: 860px) {
   .bango { min-height: 0; flex-direction: column; align-items: stretch; }
-  .bango-picha { position: relative; height: 260px; order: 2; }
+  .bango-slaidi { position: relative; height: 280px; order: 2; }
+  .slaidi-vitufe { bottom: 14px; right: 50%; transform: translateX(50%); }
   .bango::before { display: none; }
   .bango .chombo { padding-top: 40px; padding-bottom: 32px; }
 }
