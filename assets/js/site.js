@@ -181,7 +181,7 @@
       picha.forEach((p, k) => p.classList.toggle("hai", k === sasa));
       vit.forEach((v, k) => v.setAttribute("aria-selected", k === sasa));
     };
-    const anza = () => { if (!punguza) { clearInterval(saa); saa = setInterval(() => onyesha(sasa + 1), 6000); } };
+    const anza = () => { if (!punguza) { clearInterval(saa); saa = setInterval(() => onyesha(sasa + 1), 3000); } };
     const simama = () => clearInterval(saa);
     eneo.querySelectorAll("[data-slaidi]").forEach(b => b.onclick = () => { onyesha(sasa + +b.dataset.slaidi); anza(); });
     vit.forEach((v, k) => v.onclick = () => { onyesha(k); anza(); });
